@@ -1,0 +1,40 @@
+# Leadership Philosophy
+
+Concepts that I care about, are deeply engrained within me. These significantly affect everything I do, my choices, and how I lead and support others.
+* **Collaboration** - foster and encourage a climate of collaboration within and beyond your team, where people are unafraid to share ideas or concerns, no matter how embryonic or contentious.
+* **Transparency** - in the challenges you and your team face, be honest and open in your decision-making.
+* **Commitment** - to the journey and your team. Direct your energy, thought, and passion toward the goals you promote to others.
+
+
+# Collaboration Philosophy
+
+When you work with others, it’s important to understand under what terms **You** are working. This is sometimes known as a ‘Collaboration Philosophy’ and it’s a useful tool for confirming what you value, need from others and require to perform at your best during partnering and collaboration. 
+* What kind of collaboration is it you are entering? 
+* Is the collaboration something you are doing voluntarily, or is it something you have been instructed, or compelled to do? 
+* So… What do you assume of others? What do you expect of them? What should they expect of you?
+
+It’s important to outline, understand and (in some cases) confirm your Collaboration Philosophy with others to:
+* Set out and manage your expectations.
+* Manage the expectations of others.
+* Establish a basis for beginning, maintaining and ending a partnership or collaboration.
+
+
+This is mine.
+
+## Integrity
+Consistently truthful, trustworthy and reliable. 
+* How will they be with the Client?
+* How will they be with the Team?
+* How will they be with Me?
+
+## Competence
+Sufficient knowledge and skills in the space they are operating. 
+* Where are they on their journey?
+* Are they aware of their journey?
+* Who are they working with to grow?
+
+## Expertise
+The ability to effectively deploy skills to reach a client’s outcome and tune this.
+* Can they match Competency to Context? 
+* Are they ready to partner to succeed?
+* How will they adapt using feedback?
