@@ -1,3 +1,6 @@
+Tom's Personal User Guide. Get to know how Tom thinks and what he thinks about. Use this to increase your understanding of Tom and what he needs to be at his best.
+
+
 # Leadership Philosophy
 
 Concepts that I care about, are deeply engrained within me. These significantly affect everything I do, my choices, and how I lead and support others.
