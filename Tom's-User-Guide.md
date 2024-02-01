@@ -4,9 +4,15 @@ Tom's Personal User Guide. Get to know how Tom thinks and what he thinks about. 
 # Leadership Philosophy
 
 Concepts that I care about, are deeply engrained within me. These significantly affect everything I do, my choices, and how I lead and support others.
-* **Collaboration** - foster and encourage a climate of collaboration within and beyond your team, where people are unafraid to share ideas or concerns, no matter how embryonic or contentious.
-* **Transparency** - in the challenges you and your team face, be honest and open in your decision-making.
-* **Commitment** - to the journey and your team. Direct your energy, thought, and passion toward the goals you promote to others.
+## Collaboration
+Foster and encourage a climate of collaboration within and beyond your team, where people are unafraid to share ideas or concerns, no matter how embryonic or contentious.
+
+## Transparency
+In the challenges you and your team face, be honest and open in your decision-making.
+
+## Commitment
+To the journey and your team. Direct your energy, thought, and passion toward the goals you promote to others. Your commitment inspires,
+shows congruence and promotes the same commitment from others.
 
 
 # Collaboration Philosophy
