@@ -3,7 +3,7 @@ Tom's Personal User Guide. Get to know how Tom thinks and what he thinks about. 
 
 # Leadership Philosophy
 
-Concepts that I care about, are deeply engrained within me. These significantly affect everything I do, my choices, and how I lead and support others.
+Concepts that I care about, are deeply engrained within me. These have a significant effect on everything I do, the choices I make, and how I lead and support others.
 ## Collaboration
 Foster and encourage a climate of collaboration within and beyond your team, where people are unafraid to share ideas or concerns, no matter how embryonic or contentious.
 
