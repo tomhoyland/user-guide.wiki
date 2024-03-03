@@ -16,18 +16,20 @@ Make a **Commitment** to the journey and your team. Direct your energy, thought,
 
 # Collaboration Philosophy
 
-When you work with others, it’s important to understand under what terms **You** are working. This is sometimes known as a ‘Collaboration Philosophy’ and it’s a useful tool for confirming what you value, need from others and require to perform at your best during partnering and collaboration. 
-* What kind of collaboration is it you are entering? 
+When you work with others, it’s important to understand under what terms **You** are working. This is sometimes known as a ‘Collaboration Philosophy’. It’s a useful tool for confirming what you value, and what you need from others to perform at your best when partnering and collaborating. 
+
+A Collaboration Philosophy prompts a person to consider...
+* What kind of collaboration are you entering? 
 * Is the collaboration something you are doing voluntarily, or is it something you have been instructed, or compelled to do? 
 * So… What do you assume of others? What do you expect of them? What should they expect of you?
 
-It’s important to outline, understand and (in some cases) confirm your Collaboration Philosophy with others to:
+It’s important to outline, understand and (in some cases) confirm your Collaboration Philosophy with others. This helps to...
 * Set out and manage your expectations.
 * Manage the expectations of others.
 * Establish a basis for beginning, maintaining and ending a partnership or collaboration.
 
 
-This is mine.
+This is my Collaboration Philosophy... 
 
 ## Integrity
 Consistently truthful, trustworthy and reliable. 
