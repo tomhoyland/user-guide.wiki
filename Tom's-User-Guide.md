@@ -35,13 +35,13 @@ This is my Collaboration Philosophy - 'ICE'
 
 ## Integrity
 Be consistently truthful, trustworthy, and reliable.
-* How will others be with the Client?
-* How will others be with the Team?
-* How will others be with Me?
+* How will they be with the Client?
+* How will they be with the Team?
+* How will they be with Me?
 
 ## Competence
 Possess sufficient knowledge and skills in the area of operation.
-* Where are others on their journey?
+* Where are they on their journey?
 * Are they aware of their journey?
 * Who are they working with to grow?
 
