@@ -3,48 +3,50 @@ Tom's Personal User Guide. Get to know how Tom thinks and what he thinks about. 
 
 # Leadership Philosophy
 
-My Leadership Philosophy is a short collection of concepts that I care about, which are deeply engrained within me. These have a significant effect on everything I do, the choices I make, and how I lead and support others.
+My Leadership Philosophy is a collection of concepts that I deeply care about. These principles significantly influence my actions, decisions, and how I lead and support others.
+
 ## Collaboration
-Foster and encourage a climate of **Collaboration** within and beyond your team, where people are unafraid to share ideas or concerns, no matter how embryonic or contentious.
+Foster and encourage a climate of collaboration within and beyond your team, where people feel unafraid to share ideas or concerns, no matter how embryonic or contentious.
 
 ## Transparency
-Demonstrate and promote **Transparency** wherever possible. Be transparent in the challenges you and your team face, and be honest and open in your decision-making.
+Demonstrate and promote transparency wherever possible. Be open and honest about the challenges you and your team face and in your decision-making process.
 
 ## Commitment
-Make a **Commitment** to the journey and your team. Direct your energy, thought, and passion toward the goals you promote to others. Your commitment inspires, shows congruence and encourages a similar commitment from others.
+Commit to the journey and your team. Direct your energy, thought, and passion toward the goals you advocate. Your commitment inspires others, demonstrates unity, and encourages a similar commitment from your team and others around you.
 
 
 # Collaboration Philosophy
 
-When you work with others, it’s important to understand under what terms **You** are working. This is sometimes known as a ‘Collaboration Philosophy’. It’s a useful tool for confirming what you value, and what you need from others to perform at your best when partnering and collaborating. 
+When working with others and partnering to deliver outcomes, it's essential to understand the terms of collaboration, your expectations of others and how you'll know when things are working (and when they're not) - this is known as a 'Collaboration Philosophy.' This helps clarify what you value and what you need from colleagues and client stakeholders you partner with, to create an environment where you can perform at your best, and deliver the best outcome for a client. 
 
-A Collaboration Philosophy prompts a person to consider...
-* What kind of collaboration are you entering? 
-* Is the collaboration something you are doing voluntarily, or is it something you have been instructed, or compelled to do? 
-* So… What do you assume of others? What do you expect of them? What should they expect of you?
 
-It’s important to outline, understand and (in some cases) confirm your Collaboration Philosophy with others. This helps to...
-* Set out and manage your expectations.
+Outlining, understanding, and sometimes confirming your Collaboration Philosophy with others helps:
+* Set and manage your expectations.
 * Manage the expectations of others.
-* Establish a basis for beginning, maintaining and ending a partnership or collaboration.
+* Establish a basis for beginning, maintaining, and ending a partnership or collaboration.
+
+A Collaboration Philosophy also prompts consideration of:
+* What kind of collaboration are you entering?
+* Is the collaboration voluntary, instructed, or compelled?
+* What do you assume of others? What do you expect of them? What should they expect of you?
 
 
-This is my Collaboration Philosophy... 
+This is my Collaboration Philosophy - 'ICE'
 
 ## Integrity
-Consistently truthful, trustworthy and reliable. 
-* How will they be with the Client?
-* How will they be with the Team?
-* How will they be with Me?
+Be consistently truthful, trustworthy, and reliable.
+* How will others be with the Client?
+* How will others be with the Team?
+* How will others be with Me?
 
 ## Competence
-Sufficient knowledge and skills in the space they are operating. 
-* Where are they on their journey?
+Possess sufficient knowledge and skills in the area of operation.
+* Where are others on their journey?
 * Are they aware of their journey?
 * Who are they working with to grow?
 
 ## Expertise
-The ability to effectively deploy skills to reach a client’s outcome and tune this.
+Effectively match and deploy skills based on the client's context, real needs and feedback.
 * Can they match Competency to Context? 
 * Are they ready to partner to succeed?
 * How will they adapt using feedback?
