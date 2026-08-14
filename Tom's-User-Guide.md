@@ -1,5 +1,11 @@
 Tom's Personal User Guide. Get to know how Tom thinks and what he thinks about. Use this to increase your understanding of Tom and what he needs to be at his best.
 
+# Human API 
+
+A Human API is a summary of how to get the best from a person. What they're like in an optimal state, what they need, how others might notice it, and how a person would like others to respond. A Human API expressed optimal states and also provides an opportunity for a person to describe how others will know when they need support, and how to provide it. 
+
+You can see a version of Tom's Human API here: https://github.com/tomhoyland/user-guide/blob/main/Tom-Hoyland-HumanAPI-Lite.pdf
+
 
 # Leadership Philosophy
 
